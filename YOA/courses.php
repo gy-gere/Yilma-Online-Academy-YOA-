@@ -1,5 +1,5 @@
 <?php
-require_once '../includes/db.php';
+require_once 'includes/db.php';
 
 // Initialize filter variables
 $search = $_GET['search'] ?? '';
@@ -45,7 +45,7 @@ if (!empty($params)) {
 $stmt->execute();
 $courses = $stmt->get_result();
 
-require_once '../includes/header.php';
+require_once 'includes/header.php';
 ?>
 
 <main>
@@ -55,7 +55,7 @@ require_once '../includes/header.php';
         </header>
 
         <!-- Filter and Search Form -->
-        <form action="category.php" method="get" class="row g-3 mb-4">
+        <form action="courses.php" method="get" class="row g-3 mb-4">
             <div class="col-md-4">
                 <input type="text" name="search" class="form-control" placeholder="Search courses..." value="<?php echo htmlspecialchars($search); ?>">
             </div>
@@ -97,7 +97,7 @@ require_once '../includes/header.php';
                                 <p class="card-text"><?php echo htmlspecialchars(substr($course['description_en'], 0, 100)); ?>...</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <div class="btn-group">
-                                        <a href="view.php?id=<?php echo $course['id']; ?>" class="btn btn-sm btn-outline-secondary">View</a>
+                                        <a href="courses/view.php?id=<?php echo $course['id']; ?>" class="btn btn-sm btn-outline-secondary">View</a>
                                     </div>
                                     <small class="text-muted"><?php echo ($course['price'] > 0) ? $course['price'] . ' ETB' : 'Free'; ?></small>
                                 </div>
@@ -117,5 +117,5 @@ require_once '../includes/header.php';
 <?php
 $stmt->close();
 $conn->close();
-require_once '../includes/footer.php';
+require_once 'includes/footer.php';
 ?>
