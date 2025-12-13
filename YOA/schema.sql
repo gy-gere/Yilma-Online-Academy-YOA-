@@ -87,9 +87,12 @@ CREATE TABLE `reviews` (
 );
 
 -- Insert Sample Data
-INSERT INTO `courses` (`title_en`, `title_am`, `description_en`, `description_am`, `grade_level`, `subject`, `language`, `price`) VALUES
-('Physics', 'ፊዚክስ', 'A comprehensive course on Physics.', 'ስለ ፊዚክስ አጠቃላይ ትምህርት።', 'Grade 9', 'Physics', 'English', 150.00),
-('Mathematics', 'ሒሳብ', 'Learn the fundamentals of Mathematics.', 'የሂሳብ መሰረታዊ መርሆችን ይማሩ።', 'Grade 10', 'Mathematics', 'Amharic', 150.00),
-('Chemistry', 'ኬሚስትሪ', 'Explore the world of Chemistry.', 'የኬሚስትሪን ዓለም ያስሱ።', 'Grade 11', 'Chemistry', 'English', 200.00),
-('Biology', 'ባዮሎጂ', 'Discover the wonders of Biology.', 'የባዮሎጂን አስደናቂ ነገሮች ያግኙ።', 'Grade 12', 'Biology', 'Amharic', 200.00),
-('Python for Beginners', 'ለጀማሪዎች ፓይዘን', 'A beginner-friendly introduction to Python programming.', 'ለጀማሪዎች ተስማሚ የሆነ የፓይዘን ፕሮግራሚንግ መግቢያ።', 'University', 'Programming', 'English', 300.00);
+INSERT INTO `courses` (`id`, `title_en`, `title_am`, `description_en`, `description_am`, `grade_level`, `subject`, `language`, `price`) VALUES
+(1, 'Physics', 'ፊዚክስ', 'A comprehensive course on Physics.', 'ስለ ፊዚክስ አጠቃላይ ትምህርት።', 'Grade 9', 'Physics', 'English', 150.00),
+(2, 'Mathematics', 'ሒሳብ', 'Learn the fundamentals of Mathematics.', 'የሂሳብ መሰረታዊ መርሆችን ይማሩ።', 'Grade 10', 'Mathematics', 'Amharic', 150.00),
+(3, 'Chemistry', 'ኬሚስትሪ', 'Explore the world of Chemistry.', 'የኬሚስትሪን ዓለም ያስሱ።', 'Grade 11', 'Chemistry', 'English', 200.00),
+(4, 'Biology', 'ባዮሎጂ', 'Discover the wonders of Biology.', 'የባዮሎጂን አስደናቂ ነገሮች ያግኙ።', 'Grade 12', 'Biology', 'Amharic', 200.00),
+(5, 'Python for Beginners', 'ለጀማሪዎች ፓይዘን', 'A beginner-friendly introduction to Python programming.', 'ለጀማሪዎች ተስማሚ የሆነ የፓይዘን ፕሮግራሚንግ መግቢያ።', 'University', 'Programming', 'English', 300.00);
+
+INSERT INTO `lessons` (`course_id`, `title_en`, `title_am`, `video_url`, `pdf_resource`) VALUES
+(1, 'Introduction to Mechanics', 'የሜካኒክስ መግቢያ', 'https://www.youtube.com/embed/dQw4w9WgXcQ', '/uploads/resources/physics-intro.pdf');

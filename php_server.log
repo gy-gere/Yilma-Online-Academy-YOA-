@@ -77,3 +77,117 @@
 [Sat Dec 13 02:12:37 2025] 127.0.0.1:49904 Accepted
 [Sat Dec 13 02:12:37 2025] 127.0.0.1:49904 [200]: GET /assets/css/style.css
 [Sat Dec 13 02:12:37 2025] 127.0.0.1:49904 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43844 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43844 [200]: GET /auth/login.php
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43844 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43850 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43850 [200]: POST /auth/login.php
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43850 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43856 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43856 [200]: GET /courses/category.php
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43856 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43872 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43872 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43872 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43882 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43882 [200]: GET /courses/view.php?id=1
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43882 Closing
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43896 Accepted
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43896 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:50:42 2025] 127.0.0.1:43896 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43320 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43320 [200]: GET /auth/login.php
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43320 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43332 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43332 [302]: POST /auth/login.php
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43332 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43344 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43344 [200]: GET /dashboard/student_dashboard.php
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43344 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43358 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43372 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43358 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43358 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43372 [200]: GET /courses/category.php
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43372 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43386 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43386 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43386 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43400 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43400 [200]: GET /courses/view.php?id=1
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43400 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43410 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43410 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43410 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43412 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43412 [302]: GET /courses/enroll.php?course_id=1
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43412 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43420 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43420 [200]: GET /dashboard/student_dashboard.php?message=enrollment_success
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43420 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43422 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43422 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43422 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43424 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43424 [200]: GET /dashboard/student_dashboard.php
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43424 Closing
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43426 Accepted
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43426 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:11 2025] 127.0.0.1:43426 Closing
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43432 Accepted
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43432 [200]: GET /courses/view.php?id=1
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43432 Closing
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43438 Accepted
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43438 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:52:12 2025] 127.0.0.1:43438 Closing
+[Sat Dec 13 06:54:26 2025] 127.0.0.1:42030 Accepted
+[Sat Dec 13 06:54:26 2025] 127.0.0.1:42030 [200]: GET /auth/login.php
+[Sat Dec 13 06:54:26 2025] 127.0.0.1:42030 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42042 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42042 [302]: POST /auth/login.php
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42042 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42048 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42048 [200]: GET /dashboard/student_dashboard.php
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42048 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42060 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42060 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42060 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42062 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42062 [200]: GET /courses/category.php
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42062 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42072 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42072 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42072 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42078 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42078 [200]: GET /courses/view.php?id=1
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42078 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42094 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42094 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42094 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42106 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42106 [302]: GET /courses/enroll.php?course_id=1
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42106 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42122 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42122 [200]: GET /dashboard/student_dashboard.php?message=enrollment_success
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42122 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42130 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42130 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42130 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42134 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42134 [200]: GET /dashboard/student_dashboard.php
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42134 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42136 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42136 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42136 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42146 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42146 [200]: GET /courses/view.php?id=1
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42146 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42150 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42150 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42150 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42152 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42152 [200]: GET /courses/lesson.php?id=1
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42152 Closing
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42162 Accepted
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42162 [200]: GET /assets/css/style.css
+[Sat Dec 13 06:54:27 2025] 127.0.0.1:42162 Closing
