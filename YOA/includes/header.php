@@ -25,7 +25,7 @@ if (session_status() == PHP_SESSION_NONE) {
                     <a class="nav-link" href="/index.php">Home</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="/courses/category.php">Courses</a>
+                    <a class="nav-link" href="/courses.php">Courses</a>
                 </li>
                 <?php if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] === true): ?>
                     <li class="nav-item">
