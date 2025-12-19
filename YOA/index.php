@@ -19,52 +19,34 @@
         <div class="container">
             <h2 class="text-center mb-4">Featured Courses</h2>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
-                <!-- Placeholder for featured courses -->
-                <div class="col">
-                    <div class="card shadow-sm">
-                        <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
-                        <div class="card-body">
-                            <h5 class="card-title">Physics</h5>
-                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div class="btn-group">
-                                    <a href="#" class="btn btn-sm btn-outline-secondary">View</a>
-                                </div>
-                                <small class="text-muted">Free</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card shadow-sm">
-                        <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
-                        <div class="card-body">
-                            <h5 class="card-title">Mathematics</h5>
-                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div class="btn-group">
-                                    <a href="#" class="btn btn-sm btn-outline-secondary">View</a>
-                                </div>
-                                <small class="text-muted">150 ETB</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col">
-                    <div class="card shadow-sm">
-                        <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>
-                        <div class="card-body">
-                            <h5 class="card-title">Python for Beginners</h5>
-                            <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <div class="btn-group">
-                                    <a href="#" class="btn btn-sm btn-outline-secondary">View</a>
-                                </div>
-                                <small class="text-muted">300 ETB</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <?php
+                include 'includes/db.php';
+                $sql = "SELECT * FROM courses ORDER BY created_at DESC LIMIT 6";
+                $result = $conn->query($sql);
+
+                if ($result->num_rows > 0) {
+                    while($row = $result->fetch_assoc()) {
+                        echo '<div class="col">';
+                        echo '    <div class="card shadow-sm">';
+                        echo '        <svg class="bd-placeholder-img card-img-top" width="100%" height="225" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Placeholder: Thumbnail" preserveAspectRatio="xMidYMid slice" focusable="false"><title>Placeholder</title><rect width="100%" height="100%" fill="#55595c"></rect><text x="50%" y="50%" fill="#eceeef" dy=".3em">Thumbnail</text></svg>';
+                        echo '        <div class="card-body">';
+                        echo '            <h5 class="card-title">' . htmlspecialchars($row["title_en"]) . '</h5>';
+                        echo '            <p class="card-text">' . htmlspecialchars(substr($row["description_en"], 0, 100)) . '...</p>';
+                        echo '            <div class="d-flex justify-content-between align-items-center">';
+                        echo '                <div class="btn-group">';
+                        echo '                    <a href="courses/course_details.php?id=' . $row["id"] . '" class="btn btn-sm btn-outline-secondary">View</a>';
+                        echo '                </div>';
+                        echo '                <small class="text-muted">' . ($row["price"] > 0 ? htmlspecialchars($row["price"]) . ' ETB' : 'Free') . '</small>';
+                        echo '            </div>';
+                        echo '        </div>';
+                        echo '    </div>';
+                        echo '</div>';
+                    }
+                } else {
+                    echo "<p>No courses found.</p>";
+                }
+                $conn->close();
+                ?>
             </div>
         </div>
     </div>
