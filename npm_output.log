@@ -1,0 +1,6 @@
+
+> start
+> php -S 0.0.0.0:${PORT:=8000} -t YOA
+
+[Mon Dec 22 04:32:31 2025] PHP 8.3.6 Development Server (http://0.0.0.0:8000) started
+Terminated
